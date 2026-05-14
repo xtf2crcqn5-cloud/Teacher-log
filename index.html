@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Teacher.log()</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="background-grid"></div>
+
+<header class="topbar">
+    <div class="logo">&lt;/&gt; Teacher.log()</div>
+    <div class="status">SYSTEM STATUS : ONLINE</div>
+</header>
+
+<section class="hero">
+    <p class="mini">2026 TEACHER'S DAY PROJECT</p>
+    <h1>선생님께 전달되는<br><span>17개의 감사 메시지</span></h1>
+    <p class="sub">
+        학생들이 직접 작성한 롤링페이퍼를<br>
+        작은 코드 프로젝트로 담아보았습니다.
+    </p>
+
+    <button onclick="scrollToCards()">ACCESS MEMORY</button>
+</section>
+
+<section class="cards-section" id="cards">
+    <div class="cards-grid">
+
+        <div class="card" onclick="openModal('김다영', '선생님 항상 감사합니다! 정보 시간이 진짜 재밌었어요.')">
+            <div class="card-top">
+                <span class="dot green"></span>
+                <span class="dot yellow"></span>
+                <span class="dot red"></span>
+            </div>
+            <h3>김다영.py</h3>
+            <p>CLICK TO OPEN</p>
+        </div>
+
+        <div class="card" onclick="openModal('이서준', '항상 친절하게 알려주셔서 감사했어요!')">
+            <div class="card-top">
+                <span class="dot green"></span>
+                <span class="dot yellow"></span>
+                <span class="dot red"></span>
+            </div>
+            <h3>이서준.py</h3>
+            <p>CLICK TO OPEN</p>
+        </div>
+
+        <div class="card" onclick="openModal('박하은', '앞으로도 오래 기억에 남을 선생님이실 거예요!')">
+            <div class="card-top">
+                <span class="dot green"></span>
+                <span class="dot yellow"></span>
+                <span class="dot red"></span>
+            </div>
+            <h3>박하은.py</h3>
+            <p>CLICK TO OPEN</p>
+        </div>
+
+        <div class="card fake">
+            <div class="typing">loading classmates...</div>
+        </div>
+
+    </div>
+</section>
+
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <span id="modalName">학생 이름</span>
+            <button onclick="closeModal()">X</button>
+        </div>
+        <div class="message" id="modalMessage"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
